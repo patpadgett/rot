@@ -1,5 +1,7 @@
 # rot
 
+[![CI](https://github.com/patpadgett/rot/actions/workflows/test.yml/badge.svg)](https://github.com/patpadgett/rot/actions/workflows/test.yml) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 **A codebase entropy and health inspector for the terminal.**
 
 `rot` scans a local git repository and turns its history and structure into a
