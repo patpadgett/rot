@@ -7,6 +7,7 @@ from io import StringIO
 
 from rich.console import Console
 
+from rot import __version__
 from rot.demo import demo_snapshot
 from rot.report import export_json, print_report, snapshot_payload
 
@@ -16,7 +17,7 @@ NOW = 1_750_000_000.0
 def test_snapshot_payload_has_stable_schema(demo):
     payload = snapshot_payload(demo, demo=True)
     assert payload["schema"] == "rot.snapshot.v1"
-    assert payload["version"] == "0.1.0"
+    assert payload["version"] == __version__
     assert payload["demo"] is True
     assert payload["generated_at"]
     assert payload["summary"]["name"] == "ledger-api"

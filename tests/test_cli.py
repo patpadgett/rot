@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pytest
 
+from rot import __version__
 from rot.cli import build_parser, main
 
 
@@ -15,7 +16,7 @@ def test_parser_help_and_version(capsys):
     with pytest.raises(SystemExit) as version:
         parser.parse_args(["--version"])
     assert version.value.code == 0
-    assert "rot 0.1.0" in capsys.readouterr().out
+    assert f"rot {__version__}" in capsys.readouterr().out
 
     with pytest.raises(SystemExit) as help_exit:
         parser.parse_args(["--help"])
